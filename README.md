@@ -2,7 +2,7 @@
 
 Frontend Engineer based in Taipei. This repository links to my personal portfolio site.
 
-**[View Portfolio →](https://johnny-tai.vercel.app)**
+**[View Portfolio →](https://johnnytai.com)**
 
 Built with Next.js · TypeScript · Tailwind CSS
 
